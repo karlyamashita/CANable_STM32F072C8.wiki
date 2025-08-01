@@ -17,3 +17,8 @@ Here is some info on the hardware I'm using
   * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
 
+* FYSETC UCAN
+  * https://www.aliexpress.us/item/3256804693531192.html?spm=a2g0o.order_list.order_list_main.423.47011802yfY2JM&gatewayAdapt=glo2usa
+
+* CANable V1 Pro Isolated
+  * https://www.aliexpress.us/item/3256808639155688.html
