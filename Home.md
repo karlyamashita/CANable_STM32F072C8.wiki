@@ -8,7 +8,7 @@ Welcome to the CANable__STM32F072C8 wiki!
 ---
 
 ### Software
-I will be working on converting the original CAN-X software to work in COM port mode. Once it is done then I will post a link to the project.
+> I will be working on converting the original CAN-X software to work in COM port mode. Once it is done then I will post a link to the project.
 ---
 
 ### Hardware
