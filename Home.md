@@ -5,11 +5,11 @@ Welcome to the CANable__STM32F072C8 wiki!
 * I am using the USB CDC driver instead of the Custom HID driver. So now the device connects as a COM port device. This makes it easier to work with and to avoid having to add data arguments to the `CUSTOM_HID_ReportDesc_FS` function in `usbd_custom_hid_if.c` file in the Custom HID version. 
 * The USB driver I used for the PC was very limiting. After a handful of disconneting/connecting the CAN device to the computer, the software would eventually stop auto connecting to the device.
 
----
+
 
 ### Software
-> I will be working on converting the original CAN-X software to work in COM port mode. Once it is done then I will post a link to the project.
----
+ I will be working on converting the original CAN-X software to work in COM port mode. Once it is done then I will post a link to the project.
+
 
 ### Hardware
 Here is some info on the hardware I'm using
@@ -28,3 +28,5 @@ Here is some info on the hardware I'm using
 * CANable V1 Pro Isolated
   * STM32F072C8
   * https://www.aliexpress.us/item/3256808639155688.html
+
+### Firmware
