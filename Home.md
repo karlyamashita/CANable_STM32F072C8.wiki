@@ -14,7 +14,7 @@ Welcome to the CANable__STM32F072C8 wiki!
 ### Hardware
 Here is some info on the hardware I'm using
 * P_CAN 0.7e
-  * STM32F072C8
+  * STM32F072C8 - 64 Kbytes of Flash memory
   * LED's
     * TX (Green) = PA0
     * RX (Blue) = PA1
@@ -23,14 +23,14 @@ Here is some info on the hardware I'm using
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
 
 * FYSETC UCAN
-  * STM32F072CB
+  * STM32F072CB - 128 Kbytes of Flash memory
   * LED's
     * TX (Green) = PA0
     * RX (Blue) = PA1
   * https://www.aliexpress.us/item/3256804693531192.html?spm=a2g0o.order_list.order_list_main.423.47011802yfY2JM&gatewayAdapt=glo2usa
 
 * CANable V1 Pro Isolated
-  * STM32F072C8
+  * STM32F072C8 - 64 Kbytes of Flash memory
   * https://www.aliexpress.us/item/3256808639155688.html
 
 ### Firmware
