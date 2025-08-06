@@ -22,15 +22,18 @@ Here is some info on the hardware I'm using
   * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
 
-* FYSETC UCAN
-  * STM32F072CB - 128 Kbytes of Flash memory
-  * LED's
-    * TX (Green) = PA0
-    * RX (Blue) = PA1
-  * https://www.aliexpress.us/item/3256804693531192.html?spm=a2g0o.order_list.order_list_main.423.47011802yfY2JM&gatewayAdapt=glo2usa
-
 * CANable V1 Pro Isolated
   * STM32F072C8 - 64 Kbytes of Flash memory
   * https://www.aliexpress.us/item/3256808639155688.html
+  * LED's
+    * TX (Red) = PA0
+    * RX (Blue) = PA1
+
+* FYSETC UCAN
+  * STM32F072CB - 128 Kbytes of Flash memory
+  * LED's
+    * TX (Red) = PA0
+    * RX (Red) = PA1
+  * https://www.aliexpress.us/item/3256804693531192.html?spm=a2g0o.order_list.order_list_main.423.47011802yfY2JM&gatewayAdapt=glo2usa
 
 ### Firmware
