@@ -59,4 +59,6 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 ### Cangaroo
 I'm using Cangaroo and an original CANable to send/receive CAN messages to the CANable_STM32G431C8
 
+<img width="1259" height="649" alt="Image" src="https://github.com/user-attachments/assets/fb604948-fc9f-4670-b9bc-20ee216bfd6b" />
+
 ### Docklight 
