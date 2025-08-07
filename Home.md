@@ -54,3 +54,9 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 | 0x92 | Version | Get the FW version |
 | 0x93 | Hardware | Get the Hardware version |
 | 0x94 | Frequency | Get the APB1 or PCLK1 frequency |  
+
+
+### Cangaroo
+I'm using Cangaroo and an original CANable to send/receive CAN messages to the CANable_STM32G431C8
+
+### Docklight 
