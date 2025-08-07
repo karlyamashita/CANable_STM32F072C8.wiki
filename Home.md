@@ -55,10 +55,17 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 | 0x93 | Hardware | Get the Hardware version |
 | 0x94 | Frequency | Get the APB1 or PCLK1 frequency |  
 
+--- 
 
-### Cangaroo
-I'm using Cangaroo and an original CANable to send/receive CAN messages to the CANable_STM32G431C8
+### FW Validation
+I'm am using Cangaroo and Docklight to verify that the FW works.
+
+#### Cangaroo
+I'm using Cangaroo and an original CANable to send/receive CAN messages to the CANable_STM32G431C8. I have 2 Cangaroo transmit messages that you can see that Docklight has received.
 
 <img width="1259" height="649" alt="Image" src="https://github.com/user-attachments/assets/fb604948-fc9f-4670-b9bc-20ee216bfd6b" />
 
-### Docklight 
+#### Docklight 
+I'm temporarily using Docklight until I update CAN-X to work with COM port instead of Custom HID. Here you can see I send 3 STD CAN messages and 1 EXT CAN message. In the Cangaroo software you can see it received the messages.
+
+<img width="1334" height="413" alt="Image" src="https://github.com/user-attachments/assets/2139a17b-9c18-45df-a027-792e565ef52a" />
