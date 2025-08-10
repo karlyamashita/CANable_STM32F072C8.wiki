@@ -14,6 +14,13 @@ Welcome to the CANable__STM32F072C8 wiki!
 
 ### Hardware
 Here is some info on the hardware I'm using
+* FYSETC UCAN
+  * STM32F072CB - 128 Kbytes of Flash memory
+  * LED's
+    * TX (Red) = PA0
+    * RX (Red) = PA1
+  * [FYSETC UCAN](https://amzn.to/3HpTOA6)
+
 * P_CAN 0.7e
   * STM32F072C8 - 64 Kbytes of Flash memory
   * LED's
@@ -30,12 +37,7 @@ Here is some info on the hardware I'm using
     * TX (Red) = PA0
     * RX (Blue) = PA1
 
-* FYSETC UCAN
-  * STM32F072CB - 128 Kbytes of Flash memory
-  * LED's
-    * TX (Red) = PA0
-    * RX (Red) = PA1
-  * [FYSETC UCAN](https://amzn.to/3HpTOA6)
+
 ### Firmware
 The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
 * All the processing is done outside of the interrupts. 
