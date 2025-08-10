@@ -21,6 +21,8 @@ Here is some info on the hardware I'm using
     * RX (Red) = PA1
   * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
 
+![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
+
 * P_CAN 0.7e
   * STM32F072C8 - 64 Kbytes of Flash memory
   * LED's
