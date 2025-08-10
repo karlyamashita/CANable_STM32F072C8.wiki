@@ -35,8 +35,7 @@ Here is some info on the hardware I'm using
   * LED's
     * TX (Red) = PA0
     * RX (Red) = PA1
-  * https://www.aliexpress.us/item/3256804693531192.html?spm=a2g0o.order_list.order_list_main.423.47011802yfY2JM&gatewayAdapt=glo2usa
-
+  * [FYSETC UCAN](https://amzn.to/3HpTOA6)
 ### Firmware
 The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
 * All the processing is done outside of the interrupts. 
