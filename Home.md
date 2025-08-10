@@ -19,7 +19,7 @@ Here is some info on the hardware I'm using
   * LED's
     * TX (Red) = PA0
     * RX (Red) = PA1
-  * [FYSETC UCAN](https://amzn.to/3HpTOA6)
+  * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
 
 * P_CAN 0.7e
   * STM32F072C8 - 64 Kbytes of Flash memory
