@@ -23,6 +23,16 @@ Here is some info on the hardware I'm using
 
 ![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
 
+* Jhoinrch
+  * STM32F072CB - 128 Kbytes of flash memory
+  * LED's
+    * Tx (Yellow) = PB0
+    * Rx (Yellow) = PB1
+  * Get [USB to CAN Bus Converter](https://amzn.to/45cS3PZ) on Amazon. Currently $18.99
+
+![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
+
+
 * P_CAN 0.7e
   * STM32F072C8 - 64 Kbytes of Flash memory
   * LED's
