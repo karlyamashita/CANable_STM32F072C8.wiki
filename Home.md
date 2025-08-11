@@ -7,7 +7,7 @@ Welcome to the CANable__STM32F072C8 wiki!
 
 
 
-### CAN bus anaylyzer software
+### CAN bus analyzer software
 [CAN-X CDC](https://github.com/karlyamashita/CAN-X) has been updated to work with these devices. There are some pending issues but so far sending and receiving CAN messages works.
 
 
