@@ -32,6 +32,6 @@ Go to this website and use the DFU updater https://devanlai.github.io/webdfu/dfu
 6. Disconnect the CANable from the USB cable or computer and disable the boot pin.
 7. Re-connect the USB cable back to the CANable and you should hear it connect to the computer.
 8. The 2 LED's should blink 3 times as an indication that the FW is running. 
-   * Some devices green/blue LED's while others may have the same color for both LED's.
+   * Some devices have a green/blue LED's while others may have the same color for both LED's.
    * A 3rd LED usually indicates Power when connected to a USB port.
 9. If you don't get the LED's to blink, then double check to be sure you have selected the correct FW for your device and try updating again. 
