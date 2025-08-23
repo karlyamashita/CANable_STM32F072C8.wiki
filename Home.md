@@ -38,7 +38,7 @@ Here is some info on the hardware I'm using
     * Tx (Red) = PB2
     * Rx (Red) = PB10
     * Status (Red) = PB11
-  Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
+  * Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
 
 ![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
 
