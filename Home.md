@@ -32,6 +32,15 @@ Here is some info on the hardware I'm using
 
 ![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
 
+* Innomaker USB2CAN
+  * STM32F072C8 - 128 Kbytes of flash memory
+  * LED's    
+    * Tx (Red) = PB2
+    * Rx (Red) = PB10
+    * Status (Red) = PB11
+  Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
+
+![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
 
 * P_CAN 0.7e
   * STM32F072C8 - 64 Kbytes of Flash memory
