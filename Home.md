@@ -98,7 +98,7 @@ Here is some info on the hardware I'm using
     * TX (Red) = PA0
     * RX (Blue) = PA1
 
-![alt](<img width="2047" height="1367" alt="Image" src="https://github.com/user-attachments/assets/08a7be3f-00c7-4762-9476-c3a2a7078b3c" />)
+![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
 
 --- 
 ### Firmware
