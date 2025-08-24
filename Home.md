@@ -38,12 +38,12 @@ Here is some info on the hardware I'm using
   * Pros
     * Has nice PCB top and bottom covers sandwiching the main PCB board. 
     * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
-    * Provided schematic upon request.
+    * Company provided schematic upon request.
   * Cons
     * LED's are not using the default PA0/PA1 pins.
     * I wish the LED's were different colors like the original CANable.
     * Uses USB Type A connector. 
-    * The device no longer goes into boot mode so isn't recognized. However, it is still can be programmed by SWD pins. Will need to replace since it's from Amazon and under 30 days.
+    * The device no longer goes into boot mode so isn't recognized. However, it still can be programmed by SWD pins using ST-LinkV2. Will need to replace since it's from Amazon and under 30 days.
   * STM32F072CB - 128 Kbytes of flash memory
   * LED's
     * Tx (Yellow) = PB0
@@ -61,7 +61,7 @@ Here is some info on the hardware I'm using
     * Uses standard DB9 CAN bus pinouts.
     * Has adapter from DB9 to screw terminals.
     * Has a status LED that can be controlled by STM32. I just blink it for a SOH so you know it's running.
-    * Looks to have UART and I2C pin access. Need to schematic to confirm which pins are used.
+    * Looks to have UART and I2C pin access. Need to get hands on schematic to confirm which pins are used.
   * Cons
     * LED's are not using the default PA0/PA1 pins. 
     * I wish the LED's were different colors like the original CANable.
