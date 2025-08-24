@@ -80,6 +80,7 @@ Here are some info on all the hardware I'm using
 ***
 
 ### P_CAN 0.7e
+(The only distinguishable name on the PCB)
   * Pros
     * Build quality is good.
     * Has spring type connector for CANH/CANL.
