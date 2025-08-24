@@ -98,7 +98,9 @@ Here is some info on the hardware I'm using
     * TX (Red) = PA0
     * RX (Blue) = PA1
 
+<img width="2047" height="1367" alt="Image" src="https://github.com/user-attachments/assets/08a7be3f-00c7-4762-9476-c3a2a7078b3c" />
 
+--- 
 ### Firmware
 The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
 * All the processing is done outside of the interrupts. 
