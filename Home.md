@@ -38,6 +38,7 @@ Here is some info on the hardware I'm using
   * Pros
     * Has nice PCB top and bottom covers sandwiching the main PCB board. 
     * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
+    * Provided schematic upon request.
   * Cons
     * I wish the LED's were different colors like the original CANable.
     * Uses USB Type A connector. 
