@@ -14,7 +14,7 @@ Welcome to the CANable__STM32F072C8 wiki!
 
 ### Hardware
 Here is some info on the hardware I'm using
-* FYSETC UCAN
+### FYSETC UCAN
   * Pros
     * Build quality is good. Nice and narrow
     * USB Type C connector
@@ -31,8 +31,10 @@ Here is some info on the hardware I'm using
   * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
 
 ![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
----
-* Jhoinrch
+
+***
+
+### Jhoinrch
   * Pros
     * Has nice PCB top and bottom covers sandwiching the main PCB board. 
     * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
@@ -47,11 +49,13 @@ Here is some info on the hardware I'm using
   * Get [USB to CAN Bus Converter](https://amzn.to/45cS3PZ) on Amazon. Currently $18.99
 
 ![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
----
-* Innomaker USB2CAN
+
+***
+
+### Innomaker USB2CAN
   * Pros
     * Build quality is good. 
-    * CAN bus isolation circuitry built-in.
+    * ISO1050 CAN bus isolation IC.
     * Uses standard DB9 CAN bus pinouts.
     * Has adapter from DB9 to screw terminals.
     * Has a status LED that can be controlled by STM32. I just blink it for a SOH so you know it's running.
@@ -69,8 +73,10 @@ Here is some info on the hardware I'm using
   * Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
 
 ![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
----
-* P_CAN 0.7e
+
+***
+
+### P_CAN 0.7e
   * Pros
     * Build quality is good.
     * Has spring type connector for CANH/CANL.
@@ -86,8 +92,10 @@ Here is some info on the hardware I'm using
     * Uses inverse logic for LED control.
   * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
----
-* CANable V1 Pro Isolated
+
+***
+
+### CANable V1 Pro Isolated
   * Pros
     * Build quality is good.
     * Uses ADM3053 Isolation IC.
@@ -103,7 +111,9 @@ Here is some info on the hardware I'm using
 
 ![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
 
---- 
+
+***
+ 
 ### Firmware
 The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
 * All the processing is done outside of the interrupts. 
@@ -123,7 +133,9 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 | 0x93 | Hardware | Get the Hardware version |
 | 0x94 | Frequency | Get the APB1 or PCLK1 frequency |  
 
---- 
+
+***
+ 
 
 ### FW Validation
 At this point I have the FW working and CAN-X working so I no longer am using Cangaroo and it's companion FW.
