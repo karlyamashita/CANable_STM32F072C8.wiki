@@ -95,7 +95,7 @@ Here is some info on the hardware I'm using
     * Uses inverse logic for LED control.
   * Get it on Amazon [Meiliyizu](https://amzn.to/4mWfjaP)
 ![Image](https://m.media-amazon.com/images/I/61hjrz11lmL._AC_SL1500_.jpg)
-  >Note: It does not come with the 4-pin white connector as seen in picture. I soldered one in for using SWD debbuging.
+
 
 ***
 
