@@ -93,8 +93,8 @@ Here is some info on the hardware I'm using
     * TX (Green) = PA0
     * RX (Blue) = PA1
     * Uses inverse logic for LED control.
-  * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
-![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
+  * Get it on Amazon [Meiliyizu](https://amzn.to/4mWfjaP)
+![Image](https://m.media-amazon.com/images/I/61hjrz11lmL._AC_SL1500_.jpg)
   >Note: It does not come with the 4-pin white connector as seen in picture. I soldered one in for using SWD debbuging.
 
 ***
