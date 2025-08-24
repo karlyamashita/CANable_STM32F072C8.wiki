@@ -21,7 +21,7 @@ Here is some info on the hardware I'm using
     * Removable screw terminal connector.
   * Cons
     * I wish the Tx/Rx LED's were different color like green and blue on the original CANable.
-    * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness. 
+    * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness if you want to debug. 
     * Need to solder at least 2 pin header for the boot pin.
     * No case, but I already knew that prior to purchasing. 
   * STM32F072CB - 128 Kbytes of Flash memory
@@ -39,6 +39,7 @@ Here is some info on the hardware I'm using
   * Cons
     * I wish the LED's were different colors like the original CANable.
     * Uses USB Type A connector. 
+    * The device no longer goes into boot mode so isn't recognized. However, it is still can be programmed by SWD pins. Will need to replace since it's from Amazon and under 30 days.
   * STM32F072CB - 128 Kbytes of flash memory
   * LED's
     * Tx (Yellow) = PB0
