@@ -67,6 +67,7 @@ Here is some info on the hardware I'm using
     * Uses micro-USB connector. 
     * No case for this version I have. Innomaker does have another version in a case. I need to get a hold of one for validation. 
     * Need to solder a 2 pin header for the Boot pin.
+    * Need to solder a 2 pin header for the 120 Ohm terminating resistor.
   * STM32F072C8 - 128 Kbytes of flash memory
   * LED's    
     * Tx (Red) = PB2
