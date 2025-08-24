@@ -93,7 +93,7 @@ Here is some info on the hardware I'm using
     * TX (Green) = PA0
     * RX (Blue) = PA1
     * Uses inverse logic for LED control.
-  * Get it on Amazon [Meiliyizu](https://amzn.to/4mWfjaP)
+  * Get it on [Amazon](https://amzn.to/4mWfjaP)
 ![Image](https://m.media-amazon.com/images/I/61hjrz11lmL._AC_SL1500_.jpg)
 
 
