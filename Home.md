@@ -31,7 +31,7 @@ Here is some info on the hardware I'm using
   * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
 
 ![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
-
+---
 * Jhoinrch
   * Pros
     * Has nice PCB top and bottom covers sandwiching the main PCB board. 
@@ -47,7 +47,7 @@ Here is some info on the hardware I'm using
   * Get [USB to CAN Bus Converter](https://amzn.to/45cS3PZ) on Amazon. Currently $18.99
 
 ![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
-
+---
 * Innomaker USB2CAN
   * Pros
     * Build quality is good. 
@@ -69,7 +69,7 @@ Here is some info on the hardware I'm using
   * Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
 
 ![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
-
+---
 * P_CAN 0.7e
   * Pros
     * Build quality is good.
@@ -86,7 +86,7 @@ Here is some info on the hardware I'm using
     * Uses inverse logic for LED control.
   * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
-
+---
 * CANable V1 Pro Isolated
   * Pros
     * Build quality is good.
