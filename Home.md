@@ -61,6 +61,7 @@ Here is some info on the hardware I'm using
     * Uses standard DB9 CAN bus pinouts.
     * Has adapter from DB9 to screw terminals.
     * Has a status LED that can be controlled by STM32. I just blink it for a SOH so you know it's running.
+    * Looks to have UART and I2C pin access. Need to schematic to confirm which pins are used.
   * Cons
     * LED's are not using the default PA0/PA1 pins. 
     * I wish the LED's were different colors like the original CANable.
