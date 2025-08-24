@@ -40,6 +40,7 @@ Here is some info on the hardware I'm using
     * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
     * Provided schematic upon request.
   * Cons
+    * LED's are not using the default PA0/PA1 pins.
     * I wish the LED's were different colors like the original CANable.
     * Uses USB Type A connector. 
     * The device no longer goes into boot mode so isn't recognized. However, it is still can be programmed by SWD pins. Will need to replace since it's from Amazon and under 30 days.
