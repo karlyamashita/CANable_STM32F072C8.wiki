@@ -15,6 +15,14 @@ Welcome to the CANable__STM32F072C8 wiki!
 ### Hardware
 Here is some info on the hardware I'm using
 * FYSETC UCAN
+  * Pros
+    * Build quality is good. Nice and narrow
+    * USB Type C connector
+    * Removable screw terminal connector.
+  * Cons
+    * I wish the Tx/Rx LED's were different color like green and blue on the original CANable.
+    * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness. 
+    * No case, but I already knew that prior to purchasing. 
   * STM32F072CB - 128 Kbytes of Flash memory
   * LED's
     * TX (Red) = PA0
@@ -24,6 +32,12 @@ Here is some info on the hardware I'm using
 ![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
 
 * Jhoinrch
+  * Pros
+    * Has nice PCB top and bottom covers sandwiching the main PCB board. 
+    * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
+  * Cons
+    * I wish the LED's were different colors like the original CANable.
+    * Uses USB Type A connector. 
   * STM32F072CB - 128 Kbytes of flash memory
   * LED's
     * Tx (Yellow) = PB0
@@ -33,6 +47,17 @@ Here is some info on the hardware I'm using
 ![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
 
 * Innomaker USB2CAN
+  * Pros
+    * Build quality is good. 
+    * CAN bus isolation circuitry built-in.
+    * Uses standard DB9 CAN bus pinouts.
+    * Has adapter from DB9 to screw terminals.
+    * Has a status LED that can be controlled by STM32. I just blink it for a SOH so you know it's running.
+  * Cons
+    * LED's are not using the default PA0/PA1 pins. 
+    * I wish the LED's were different colors like the original CANable.
+    * Uses micro-USB connector. 
+    * No case for this version I have. Innomaker does have another version in a case. I need to get a hold of one for validation. 
   * STM32F072C8 - 128 Kbytes of flash memory
   * LED's    
     * Tx (Red) = PB2
@@ -43,6 +68,14 @@ Here is some info on the hardware I'm using
 ![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
 
 * P_CAN 0.7e
+  * Pros
+    * Build quality is good.
+    * Has spring type connector for CANH/CANL.
+    * 120 Ohm terminating resistor switch.
+    * USB Type C connector
+  * Cons
+    * No case
+    * Needs GND terminal in spring connector.
   * STM32F072C8 - 64 Kbytes of Flash memory
   * LED's
     * TX (Green) = PA0
@@ -52,6 +85,13 @@ Here is some info on the hardware I'm using
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
 
 * CANable V1 Pro Isolated
+  * Pros
+    * Build quality is good.
+    * Uses ADM3053 Isolation IC.
+    * Has push button for Boot pin. 
+    * USB Type C connector
+  * Cons
+    * LED's are different colors but not following CANable defaults. Green is uses as power indicator while red is used for CAN Rx. They should be swapped.
   * STM32F072C8 - 64 Kbytes of Flash memory
   * https://www.aliexpress.us/item/3256808639155688.html
   * LED's
