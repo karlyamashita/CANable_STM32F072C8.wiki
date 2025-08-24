@@ -13,7 +13,7 @@ Welcome to the CANable__STM32F072C8 wiki!
 ***
 
 ### Hardware
-Here is some info on the hardware I'm using
+Here are some info on all the hardware I'm using
 ### FYSETC UCAN
   * Pros
     * Build quality is good. Nice and narrow
