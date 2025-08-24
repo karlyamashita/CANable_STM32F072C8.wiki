@@ -22,6 +22,7 @@ Here is some info on the hardware I'm using
   * Cons
     * I wish the Tx/Rx LED's were different color like green and blue on the original CANable.
     * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness. 
+    * Need to solder at least 2 pin header for the boot pin.
     * No case, but I already knew that prior to purchasing. 
   * STM32F072CB - 128 Kbytes of Flash memory
   * LED's
@@ -58,6 +59,7 @@ Here is some info on the hardware I'm using
     * I wish the LED's were different colors like the original CANable.
     * Uses micro-USB connector. 
     * No case for this version I have. Innomaker does have another version in a case. I need to get a hold of one for validation. 
+    * Need to solder a 2 pin header for the Boot pin.
   * STM32F072C8 - 128 Kbytes of flash memory
   * LED's    
     * Tx (Red) = PB2
