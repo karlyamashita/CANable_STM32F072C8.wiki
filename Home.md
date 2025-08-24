@@ -94,6 +94,7 @@ Here is some info on the hardware I'm using
     * Uses inverse logic for LED control.
   * https://www.aliexpress.us/item/3256806155538036.html?spm=a2g0o.order_list.order_list_main.232.2308180259DakN&gatewayAdapt=glo2usa
 ![Image](https://github.com/user-attachments/assets/e3d27cf0-35b3-4221-a780-e724107bc9ce)
+  >Note: It does not come with the 4-pin white connector as seen in picture. I soldered one in for using SWD debbuging.
 
 ***
 
@@ -112,7 +113,7 @@ Here is some info on the hardware I'm using
     * RX (Blue) = PA1
 
 ![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
-
+>Note: Doesn't come with the 4-pin header as seen in picture. I soldered some pins in for SWD debugging.
 
 ***
  
