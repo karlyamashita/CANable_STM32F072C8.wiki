@@ -52,30 +52,6 @@ Here are some info on all the hardware I'm using
 
 ![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
 
-***
-
-### Innomaker USB2CAN
-  * Pros
-    * Build quality is good. 
-    * ISO1050 CAN bus isolation IC.
-    * Uses standard DB9 CAN bus pinouts.
-    * Has adapter from DB9 to screw terminals.
-    * Has a status LED that can be controlled by STM32. I just blink it for a SOH so you know it's running.
-    * Looks to have UART and I2C pin access. Need to get hands on schematic to confirm which pins are used.
-  * Cons
-    * LED's are not using the default PA0/PA1 pins. 
-    * I wish the LED's were different colors like the original CANable.
-    * Uses micro-USB connector. 
-    * No case for this version I have. Innomaker does have another version in a case. I need to get a hold of one for validation. 
-    * Need to solder a 2 pin header for the Boot pin.
-  * STM32F072C8 - 128 Kbytes of flash memory
-  * LED's    
-    * Tx (Red) = PB2
-    * Rx (Red) = PB10
-    * Status (Red) = PB11
-  * Get [USB2CAN](https://amzn.to/4fMHYNc) on Amazon.
-
-![alt](https://m.media-amazon.com/images/I/71sFoVlvxCL._AC_SL1500_.jpg)
 
 ***
 
