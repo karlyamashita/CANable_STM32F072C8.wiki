@@ -122,3 +122,6 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 At this point I have the FW working and CAN-X working so I no longer am using Cangaroo and it's companion FW.
 I now have 2 to 3 CANable devices using v3.0.1 FW and CAN-X sending CAN messages back and forth.
 
+### Building the Project
+This project was developed in [STM32CubeIDE V1.19.0](https://www.st.com/en/development-tools/stm32cubeide.html) with FW Package `STM32Cube FW_F0 V1.11.5`.
+Be sure to use the same versions as to not run into any build issues.
