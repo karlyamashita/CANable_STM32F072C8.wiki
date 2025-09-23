@@ -125,3 +125,7 @@ I now have 2 to 3 CANable devices using v3.0.1 FW and CAN-X sending CAN messages
 ### Building the Project
 This project was developed in [STM32CubeIDE V1.19.0](https://www.st.com/en/development-tools/stm32cubeide.html) with FW Package `STM32Cube FW_F0 V1.11.5`.
 Be sure to use the same versions as to not run into any build issues.
+
+
+### CAN Jammer
+While you're here, check out the [CAN Jammer](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG) project that uses a dual CAN device to help reverse engineer CAN bus messages.
