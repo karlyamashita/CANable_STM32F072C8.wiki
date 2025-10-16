@@ -94,6 +94,26 @@ Here are some info on all the hardware I'm using
 >Note: Doesn't come with the 4-pin header as seen in picture. I soldered some pins in for SWD debugging.
 
 ***
+
+### Innomaker USB2CAN-X2
+* Pros
+    * Has 2 CAN channels with their own STM32F072C8
+    * USB Hub controller built-in. So only need one USB A to B cable.
+    * Build quality is good.
+    * Uses CAN Isolation IC. 
+    * Has CAN Tx and Rx LED's for both CAN nodes
+  * Cons
+    * The STM32 is code protected with RDP2 so you can't re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
+    * Same green LED's for Tx/Rx indicators per CAN node.
+  * STM32F072C8 - 64 Kbytes of Flash memory
+  * https://amzn.to/434sq2r
+  * LED's
+    * TX (Green) = 
+    * RX (Green) = 
+
+<img width="1080" height="721" alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
+
+***
  
 ### Firmware
 The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
