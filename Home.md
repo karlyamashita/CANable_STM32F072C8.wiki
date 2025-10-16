@@ -111,7 +111,7 @@ Here are some info on all the hardware I'm using
     * TX (Green) = 
     * RX (Green) = 
 
-<img width="1080" height="721" alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
+<img alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
 
 ***
  
