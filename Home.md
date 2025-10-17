@@ -102,12 +102,12 @@ Here are some info on all the hardware I'm using
     * Build quality is good.
     * Uses CAN Isolation IC. 
     * Has CAN Tx and Rx LED's for both CAN nodes
-  * Cons
+* Cons
     * The STM32 is code protected with RDP2 so you can't re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
     * Same green LED's for Tx/Rx indicators per CAN node.
-  * STM32F072C8 - 64 Kbytes of Flash memory
-  * https://amzn.to/434sq2r
-  * LED's
+* STM32F072C8 - 64 Kbytes of Flash memory
+* https://amzn.to/434sq2r
+* LED's
     * TX (Green) = 
     * RX (Green) = 
 
