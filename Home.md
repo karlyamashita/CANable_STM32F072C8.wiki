@@ -1,4 +1,4 @@
-Welcome to the CANable__STM32F072C8 wiki!
+Welcome to the CANable_STM32F072C8 wiki!
 
 ### What's new
 * This project now has all the drivers in the project instead of linking to certain drivers located outside of the project and in my `common_libraries` folder. Over the months/years I would make some updates to the drivers but then it would break the original projects because they were linked and were not compatible anymore.
