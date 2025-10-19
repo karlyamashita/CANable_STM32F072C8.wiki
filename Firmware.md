@@ -81,7 +81,7 @@ extern UART_DMA_Struct_t uart1_msg;
 | uint8_t | uint16_t | uint8_t | uint8_t data[252] |
 
 #### Commands
-| Command value | Name | Description |
+| Command value | Name | Description | Returns
 | --- | --- | --- |
 | 0x80 | CAN message | Send/Receive CAN message | This command will send `Reserved`, `Size` and `Data` values.
 | 0x30 | CAN mode | Sets the CAN mode |
