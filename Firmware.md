@@ -84,7 +84,7 @@ extern UART_DMA_Struct_t uart1_msg;
 ### `data` structure in `USB Data Structure`, (CAN Data structure)
 | IDE | RTR/Err | Node | Reserved | ArbID | DLC | Data |
 | --- | --- | --- | --- | --- | --- |--- |
-| uint8_t | RTR:1/Err:1 | Node:4 | uint8_t | uint32_t | uint8_t | uint8_t[8] |    
+| uint8_t | RTR:1/Err:1 | Node:4 | uint8_t | uint32_t | uint8_t | uint8_t data[8] |    
 
 #### Commands
 | Command value | Name | Description | Type |
