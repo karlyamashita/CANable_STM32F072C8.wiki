@@ -83,10 +83,11 @@ extern UART_DMA_Struct_t uart1_msg;
 #### Commands
 | Command value | Name | Description |
 | --- | --- | --- |
-| 0x80 | CAN message | Send/Receive CAN message | This is the only command that will send `Reserved`, `Size` and `Data` values.
+| 0x80 | CAN message | Send/Receive CAN message | This command will send `Reserved`, `Size` and `Data` values.
 | 0x30 | CAN mode | Sets the CAN mode |
 | 0x90 | Info | Get's CAN BTR, Version, Hardware, and Frequency at once.
-| 0x91 | CAN BTR | Get the CAN bit rate as register value |
-| 0x92 | Version | Get the FW version |
-| 0x93 | Hardware | Get the Hardware version |
-| 0x94 | Frequency | Get the APB1 or PCLK1 frequency | 
+| 0x91 | CAN BTR | Get the CAN bit rate as register value | Will return a 4 byte value
+| 0x92 | Version | Get the FW version | Will return a string value
+| 0x93 | Hardware | Get the Hardware version | Will return a string value
+| 0x94 | Frequency | Get the APB1 or PCLK1 frequency | Will return a string value
+| 0x95 | CAN Baud rate | Set the baud rate. This command will send `Reserved`, `Size` and `Data` values.
