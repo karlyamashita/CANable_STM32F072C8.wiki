@@ -17,3 +17,10 @@
 4. In Middleware and Software Packs, select USB_DEVICE
 5. In Mode, select Communication Device Class (Virtual Port Com)
 <img width="752" height="538" alt="Image" src="https://github.com/user-attachments/assets/52513c6e-6424-49b7-8b06-67923a3d59be" />
+
+#### LEDs
+All LEDs are set as an output.
+1. Right click on a specific pin, set as an output.
+2. Left click to rename the pin
+<img width="494" height="248" alt="Image" src="https://github.com/user-attachments/assets/0567a841-3e8d-4f2c-9a72-ed6b9d42bf4e" />
+
