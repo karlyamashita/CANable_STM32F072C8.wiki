@@ -80,7 +80,7 @@ extern UART_DMA_Struct_t uart1_msg;
 | --- | --- | --- | --- |
 | uint8_t | uint16_t | uint8_t | uint8_t data[252] |
 
-### Data Structure
+### `data` structure in `USB Data Structure`
 | IDE | RTR/Err | Node | Reserved | ArbID | DLC | Data |
 | --- | --- | --- | --- | --- | --- |--- |
 | uint8_t | RTR:1/Err:1 | Node:4 | uint8_t | uint32_t | uint8_t | uint8_t[8] |    
