@@ -2,6 +2,9 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
 * All the processing is done outside of the interrupts. 
     * When the FW is processing data from either queue, more data coming in curing interrupt is saved into the next queue to avoid overwriting the data that is currently being processed. 
 
+# Code implementation
+Some code will need to be added to the already generated code by STM32CubeIDE.
+
 ### USB interrupt
 When you receive USB data, the function `CDC_Receive_FS` in `USB_DEVICE/App/usbd_cdc_if.c` file is called. 
 You add the code `USB_AddRxBuffer(&usb_msg, Buf, *Len);` as shown below. The parsing of the USB data is done by my parsing routine.
@@ -17,6 +20,21 @@ static int8_t CDC_Receive_FS(uint8_t* Buf, uint32_t *Len)
   return (USBD_OK);
   /* USER CODE END 6 */
 }
+```
+
+### main.c
+In `main.c`, you will need to add 2 function calls. `PollingInit` before main while loop and `PollingRoutine` inside the main while loop.
+```
+ /* Infinite loop */
+  /* USER CODE BEGIN WHILE */
+  PollingInit();
+  while (1)
+  {
+	  PollingRoutine();
+    /* USER CODE END WHILE */
+
+    /* USER CODE BEGIN 3 */
+  }
 ```
 
 ### Commands
