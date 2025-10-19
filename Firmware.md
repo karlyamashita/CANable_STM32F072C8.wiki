@@ -75,11 +75,12 @@ extern UART_DMA_Struct_t uart1_msg;
 /* USER CODE END Includes */
 ```
 
-### Commands
+### USB Data structure
 | Command | Reserved | Size | Data |
 | --- | --- | --- | --- |
 | uint8_t | uint16_t | uint8_t | uint8_t data[252] |
 
+#### Commands
 | Command value | Name | Description |
 | --- | --- | --- |
 | 0x80 | CAN message | Send/Receive CAN message | This is the only command that will send `Reserved`, `Size` and `Data` values.
