@@ -1,1 +1,1 @@
-You can download the bin files from here
+You can download the bin files from here https://github.com/karlyamashita/CANable_STM32F072C8/releases
