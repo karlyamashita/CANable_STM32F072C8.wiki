@@ -11,7 +11,7 @@
 #### Enable USB for CDC
 1. In `Connectivity`, select `USB`
 2. Under `Mode`, select `Device (FS)`
-3. In parameter setting tab, enable Speed for `Full Speed 12MBit/s`
+3. In `Parameter Setting` tab, enable `Speed` for `Full Speed 12MBit/s`
 <img width="746" height="386" alt="Image" src="https://github.com/user-attachments/assets/2ed4de83-24e9-49a8-855a-d24145111414" />
 
 4. In `Middleware and Software Packs`, select `USB_DEVICE`
