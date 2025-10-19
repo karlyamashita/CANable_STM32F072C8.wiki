@@ -1,0 +1,18 @@
+
+#### Enable the CAN peripheral
+1. In Connectivity, select CAN.
+2. In parameter settings tab, we initiate for 500Kbit/s using the following values.
+<img width="563" height="529" alt="Image" src="https://github.com/user-attachments/assets/3099c403-fbe2-4b74-8480-8bc7db2ced88" />
+
+3. Be sure to enable the NVIC
+<img width="751" height="238" alt="Image" src="https://github.com/user-attachments/assets/86f2ceee-b742-43c8-8b41-cf1530be44a7" />
+
+#### Enable USB for CDC
+1. In Connectivity, select USB
+2. Under Mode, select Device (FS)
+3. In parameter setting tab, enable Speed for Full Speed 12MBit/s
+<img width="746" height="386" alt="Image" src="https://github.com/user-attachments/assets/2ed4de83-24e9-49a8-855a-d24145111414" />
+
+4. In Middleware and Software Packs, select USB_DEVICE
+5. In Mode, select Communication Device Class (Virtual Port Com)
+<img width="752" height="538" alt="Image" src="https://github.com/user-attachments/assets/52513c6e-6424-49b7-8b06-67923a3d59be" />
