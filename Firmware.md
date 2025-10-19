@@ -3,7 +3,20 @@ The FW uses queue buffers for CAN messages and for USB CDC messages. The queues 
     * When the FW is processing data from either queue, more data coming in curing interrupt is saved into the next queue to avoid overwriting the data that is currently being processed. 
 
 ### USB interrupt
-When you receive USB data, the function in 
+When you receive USB data, the function in <> is called
+```
+static int8_t CDC_Receive_FS(uint8_t* Buf, uint32_t *Len)
+{
+  /* USER CODE BEGIN 6 */
+  USBD_CDC_SetRxBuffer(&hUsbDeviceFS, &Buf[0]);
+  USBD_CDC_ReceivePacket(&hUsbDeviceFS);
+
+  USB_AddRxBuffer(&usb_msg, Buf, *Len);
+
+  return (USBD_OK);
+  /* USER CODE END 6 */
+}
+```
 
 ### Commands
 | Command | Reserved | Size | Data |
