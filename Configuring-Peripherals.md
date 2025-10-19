@@ -24,3 +24,8 @@ All LEDs are set as an output.
 2. Right click the pin and select `Enter User Label` to rename.
 <img width="494" height="248" alt="Image" src="https://github.com/user-attachments/assets/0567a841-3e8d-4f2c-9a72-ed6b9d42bf4e" />
 
+### Generate code
+In the menu, select `Project` and then `Generate Code`. Short cut `Alt+E`
+<img width="185" height="256" alt="image" src="https://github.com/user-attachments/assets/2ca243d7-adcd-4de1-aa79-d3d3dd3d441b" />
+
+Go on to the [Firmware](https://github.com/karlyamashita/CANable_STM32F072C8/wiki/Firmware) section to add code
