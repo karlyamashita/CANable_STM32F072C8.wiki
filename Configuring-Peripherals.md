@@ -2,6 +2,7 @@
 #### Enable the CAN peripheral
 1. In Connectivity, select CAN.
 2. In parameter settings tab, we initiate for 500Kbit/s using the following values.
+  * Note: If we don't initiate with a valid baud rate, the STM32 will go into a hard fault on POR.
 <img width="563" height="529" alt="Image" src="https://github.com/user-attachments/assets/3099c403-fbe2-4b74-8480-8bc7db2ced88" />
 
 3. Be sure to enable the NVIC
