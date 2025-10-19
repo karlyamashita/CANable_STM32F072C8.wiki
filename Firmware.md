@@ -36,6 +36,48 @@ In `main.c`, you will need to add 2 function calls. `PollingInit` before main wh
     /* USER CODE BEGIN 3 */
   }
 ```
+### `main.h`
+In `main.h`, add the following includes and defines
+```
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
+
+#include <stdio.h>
+#include <stdint.h>
+#include <stdbool.h>
+#include <string.h>
+#include <stdlib.h>
+#include <math.h>
+#include <errno.h>
+#include <ctype.h>
+#include <inttypes.h>
+#define Nop() asm(" NOP ")
+
+#include "ErrorStatus.h"
+#include "ProtocolCommands.h"
+#include "RingBuffer.h"
+#include "CAN_Buffer.h"
+#include "CAN_Filter.h"
+#include "CAN_Mode.h"
+#include "GPIO_Handler.h"
+#include "STM32_UID.h"
+#include "TimerCallback.h"
+#include "UART_DMA_Idle_Circular_Drv_STM32.h"
+#include "USB_CDC_Buffer.h"
+#include "USB_CAN_Convert.h"
+
+#include "PollingRoutine.h"
+
+extern CAN_HandleTypeDef hcan;
+extern UART_HandleTypeDef huart1;
+
+extern TimerCallbackStruct timerCallback;
+extern USB_MsgStruct usb_msg;
+extern CAN_MsgStruct can_msg;
+extern UART_DMA_Struct_t uart1_msg;
+
+/* USER CODE END Includes */
+```
 
 ### Commands
 | Command | Reserved | Size | Data |
