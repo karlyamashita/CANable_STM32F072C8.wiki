@@ -20,7 +20,7 @@
 
 #### LEDs
 All LEDs are set as an output.
-1. Right click on a specific pin, set as an output.
-2. Left click to rename the pin
+1. Left click on a specific pin, set as an output.
+2. Right click the pin to rename the pin
 <img width="494" height="248" alt="Image" src="https://github.com/user-attachments/assets/0567a841-3e8d-4f2c-9a72-ed6b9d42bf4e" />
 
