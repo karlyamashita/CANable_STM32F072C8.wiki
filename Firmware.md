@@ -1,5 +1,5 @@
 # Code implementation
-Some code will need to be added to the already generated code by STM32CubeIDE.
+Some code will need to be added to the already generated code by STM32CubeIDE. This should have been done in [Configuring Peripherals](https://github.com/karlyamashita/CANable_STM32F072C8/wiki/Configuring-Peripherals)
 
 ### USB interrupt
 When you receive USB data, the function `CDC_Receive_FS` in `USB_DEVICE/App/usbd_cdc_if.c` file is called. 
