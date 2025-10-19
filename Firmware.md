@@ -1,19 +1,3 @@
-The FW uses queue buffers for CAN messages and for USB CDC messages. The queues are user adjustable in size. 
-* All the processing is done outside of the interrupts. 
-    * When the FW is processing data from either queue, more data coming in curing interrupt is saved into the next queue to avoid overwriting the data that is currently being processed. 
-
-# Configuring the peripherals
-1. Configure CAN peripheral
-
-
-2. Configure the USB for CDC
-
-
-3. Configure the Clock
-
-
-4. Generate code
-
 # Code implementation
 Some code will need to be added to the already generated code by STM32CubeIDE.
 
