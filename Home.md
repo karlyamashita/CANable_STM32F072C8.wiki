@@ -21,6 +21,7 @@ Here are some info on all the hardware I'm using
     * Build quality is good.
     * Uses CAN Isolation IC. 
     * Has CAN Tx and Rx LED's for both CAN nodes
+    * Comes with 2 DB-9 to Screw Terminal connectors. Each has a jumper to enable the 120 Ohm terminating resistor. Also, internal to the USB2CAN-X2, there are jumpers to enable the 120 Ohm terminating resistors on each CAN node. Bu default, they do not have the jumpers so you would need to purchase.
 * Cons
     * The STM32 is code protected with RDP level 2 so you can't erase and re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
     * Same green LED's for Tx/Rx indicators per CAN node.
