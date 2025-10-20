@@ -38,6 +38,7 @@ I've soldered a 4-pin right angle header on each of the daughter boards. Below i
 
 <img alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
 
+>Since this acts as 2 separate devices, you can use 2 instances of CAN-X to view each CAN node. I'm currently working on CAN-X to be able to view both devices in 1 instance of CAN-X, instead of 2 instances of CAN-X. 
 ***
 
 ### FYSETC UCAN
