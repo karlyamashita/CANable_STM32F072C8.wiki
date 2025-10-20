@@ -114,6 +114,10 @@ Here are some info on all the hardware I'm using
 
 <img alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
 
+### SWD programming header
+I soldered a 4-pin right angle header. Below is the pin out and names of the pins
+
+<img width="1080" height="721" alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
 
 ***
  
