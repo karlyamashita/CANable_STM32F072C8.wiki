@@ -14,6 +14,32 @@ Welcome to the CANable_STM32F072C8 wiki!
 
 ### Hardware
 Here are some info on all the hardware I'm using
+### Innomaker USB2CAN-X2
+* Pros
+    * Has 2 CAN channels with their own STM32F072C8
+    * USB Hub controller built-in. So only need one USB A to B cable.
+    * Build quality is good.
+    * Uses CAN Isolation IC. 
+    * Has CAN Tx and Rx LED's for both CAN nodes
+* Cons
+    * The STM32 is code protected with RDP level 2 so you can't erase and re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
+    * Same green LED's for Tx/Rx indicators per CAN node.
+* STM32F072C8 - 64 Kbytes of Flash memory
+* https://amzn.to/434sq2r
+* LED's
+    * TX (Green) = PB2
+    * RX (Green) = PB10
+    * Status (Blue) = PB11
+
+<img alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
+
+### SWD programming header
+I've soldered a 4-pin right angle header on each of the daughter boards. Below is the pin out and names of the pins
+
+<img alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
+
+***
+
 ### FYSETC UCAN
   * Pros
     * Build quality is good. Nice and narrow
@@ -95,31 +121,6 @@ Here are some info on all the hardware I'm using
 
 ***
 
-### Innomaker USB2CAN-X2
-* Pros
-    * Has 2 CAN channels with their own STM32F072C8
-    * USB Hub controller built-in. So only need one USB A to B cable.
-    * Build quality is good.
-    * Uses CAN Isolation IC. 
-    * Has CAN Tx and Rx LED's for both CAN nodes
-* Cons
-    * The STM32 is code protected with RDP level 2 so you can't erase and re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
-    * Same green LED's for Tx/Rx indicators per CAN node.
-* STM32F072C8 - 64 Kbytes of Flash memory
-* https://amzn.to/434sq2r
-* LED's
-    * TX (Green) = PB2
-    * RX (Green) = PB10
-    * Status (Blue) = PB11
-
-<img alt="Image" src="https://github.com/user-attachments/assets/81525b50-3ec1-4cbf-9a1c-1ac4ac0a45ee" />
-
-### SWD programming header
-I've soldered a 4-pin right angle header on each of the daughter boards. Below is the pin out and names of the pins
-
-<img alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
-
-***
  
 
 ### FW Validation
