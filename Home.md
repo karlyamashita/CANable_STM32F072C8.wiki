@@ -117,7 +117,7 @@ Here are some info on all the hardware I'm using
 ### SWD programming header
 I've soldered a 4-pin right angle header on each of the daughter boards. Below is the pin out and names of the pins
 
-<img width="1080" height="721" alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
+<img alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
 
 ***
  
