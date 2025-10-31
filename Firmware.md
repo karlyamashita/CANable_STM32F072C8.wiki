@@ -74,6 +74,15 @@ extern UART_DMA_Struct_t uart1_msg;
 
 /* USER CODE END Includes */
 ```
+# Generating firmware
+You can now generate the firmware.
+
+1. Click on the build icon to verify there are no build errors.
+2. If you have a ST-LinkV2 or V3 and your device has the SWD pins soldered to the CANable, you can program directly.
+3. If you don't have SWD pins, then proceed to `Firmware Update`
+
+
+<br><br>
 
 ### USB Data structure
 | Command | Reserved | Size | Data |
