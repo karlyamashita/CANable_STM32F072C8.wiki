@@ -23,7 +23,7 @@ This project uses the [STM32CubeIDE](https://www.st.com/en/development-tools/stm
 <img width="746" height="386" alt="Image" src="https://github.com/user-attachments/assets/2ed4de83-24e9-49a8-855a-d24145111414" />
 
 4. In `Middleware and Software Packs`, select `USB_DEVICE`
-5. Under `Mode`, select `Communication Device Class (Virtual Port Com)`
+5. In the `Mode` section, select `Communication Device Class (Virtual Port Com)`
 <img width="752" height="538" alt="Image" src="https://github.com/user-attachments/assets/52513c6e-6424-49b7-8b06-67923a3d59be" />
 
 #### LEDs
