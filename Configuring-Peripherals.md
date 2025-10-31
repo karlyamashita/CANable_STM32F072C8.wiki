@@ -1,4 +1,12 @@
 
+### STM32CubeIDE
+This project uses the [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) Integrated Development Environment software. At the time of writing this Firmware, I have used version `1.19.00` with `STM32Cube FW_F0V1.11.5` Firmware package.
+
+#### Starting a new project
+1. In STM32CubeIDE, select `File>New>STM32 Project`
+2. In the `MCU/MPU Selector` tab, search for the part number `STM32F072C8`, then select any row in the table. Click `Next`.
+3. Type in a project name, the click `Finish`
+
 #### Enable the CAN peripheral
 1. In Connectivity, select CAN.
 2. In parameter settings tab, we initiate for 500Kbit/s using the following values.
