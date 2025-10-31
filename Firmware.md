@@ -78,7 +78,7 @@ extern UART_DMA_Struct_t uart1_msg;
 You can now generate the firmware.
 
 1. Click on the build icon to verify there are no build errors.
-2. If you have a ST-LinkV2 or V3 and your CANable device has the SWD pins soldered to it, you can program directly using [ST-Link programming]().
+2. If you have a ST-LinkV2 or V3 and your CANable device has the SWD pins soldered to it, you can program directly using [ST-Link programming](https://github.com/karlyamashita/CANable_STM32F072C8/wiki/ST%E2%80%90Link-Programming).
 3. If you don't have SWD pins, then proceed to [Programming BIN File](https://github.com/karlyamashita/CANable_STM32F072C8/wiki/Programming-BIN-File)
 
 
