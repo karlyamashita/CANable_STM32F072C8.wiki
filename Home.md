@@ -63,7 +63,7 @@ Here are some info on all the hardware I'm using
     * Build quality is good.
     * Uses CAN Isolation IC. 
     * Has CAN Tx and Rx LED's for both CAN nodes
-    * Comes with 2 DB-9 to Screw Terminal connectors. Each has a jumper to enable the 120 Ohm terminating resistor. Also, internal to the USB2CAN-X2, there are jumpers to enable the 120 Ohm terminating resistors on each CAN node. Bu default, they do not have the jumpers so you would need to purchase.
+    * Comes with 2 DB-9 to Screw Terminal connectors. Each has a jumper to enable the 120 Ohm terminating resistor. Also, internal to the USB2CAN-X2, there are jumpers to enable the 120 Ohm terminating resistors on each CAN node. By default, they do not have the jumpers so you would need to purchase.
 * Cons
     * The STM32 is code protected with RDP level 2 so you can't erase and re-flash with custom code. You will need to replace both the STM32F072C8 microcontrollers. 
     * Same green LED's for Tx/Rx indicators per CAN node.
@@ -82,6 +82,23 @@ I've soldered a 4-pin right angle header on each of the daughter boards. Below i
 <img alt="Image" src="https://github.com/user-attachments/assets/a08813cc-caaf-4ae9-8c82-8f9e30a13492" />
 
 >Since this acts as 2 separate devices, you can use 2 instances of CAN-X to view each CAN node. I'm currently working on CAN-X to be able to view both devices in 1 instance of CAN-X, instead of 2 instances of CAN-X. 
+
+***
+
+### Innomaker USB2CAN
+I've bought mine when Innomaker first started selling on Amazon. At that time, the STM32F072C8 was not code protect so I had no issues programming my own FW. After talking with Innomaker, they indicated that their customer wanted the devices code protect with RDP level 2. I'm not 100% sure if it was only done on the `USB2CAN-X2` or if they also code protected the `USB2CAN` as well? You will need to contact Innomaker to be sure.
+* Pros
+    * Build quality is good.
+    * Comes with DB-9 to Screw Terminal connector.
+* Cons
+    * No case.
+* STM32F072C8 - 64 Kbytes of Flash memory
+* LED's
+    * TX (Green) = PB2
+    * RX (Green) = PB10
+    * Status (Blue) = PB11
+
+
 ***
  
 
