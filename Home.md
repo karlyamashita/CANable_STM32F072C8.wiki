@@ -53,27 +53,8 @@ Here are some info on all the hardware I'm using
 
 ![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
 
-
 ***
 
-### CANable V1 Pro Isolated
-  * Pros
-    * Build quality is good.
-    * Uses ADM3053 Isolation IC.
-    * Has push button for Boot pin. 
-    * USB Type C connector
-  * Cons
-    * LED's are different colors but not following CANable defaults. Green is uses as power indicator while red is used for CAN Rx. They should be swapped.
-  * STM32F072C8 - 64 Kbytes of Flash memory
-  * https://www.aliexpress.us/item/3256808639155688.html
-  * LED's
-    * TX (Red) = PA0
-    * RX (Blue) = PA1
-
-![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
->Note: Doesn't come with the 4-pin header as seen in picture. I soldered some pins in for SWD debugging.
-
-***
 
 ### Innomaker USB2CAN-X2
 * Pros
