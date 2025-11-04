@@ -14,6 +14,67 @@ Welcome to the CANable_STM32F072C8 wiki!
 
 ### Hardware
 Here are some info on all the hardware I'm using
+
+### Jhoinrch
+  * Pros
+    * Has nice PCB top and bottom covers sandwiching the main PCB board. Less chance of shorting components. 
+    * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
+    * Company provided schematic upon request.
+  * Cons
+    * LED's are not using the default PA0/PA1 pins.
+    * I wish the LED's were different colors like the original CANable.
+    * Uses USB Type A connector. 
+    * The device no longer goes into boot mode so isn't recognized. However, it still can be programmed by SWD pins using ST-LinkV2. Will need to replace since it's from Amazon and under 30 days.
+  * STM32F072CB - 128 Kbytes of flash memory
+  * LED's
+    * Tx (Yellow) = PB0
+    * Rx (Yellow) = PB1
+  * Get [USB to CAN Bus Converter](https://amzn.to/45cS3PZ) on Amazon. Currently $18.99
+
+![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
+
+***
+
+### FYSETC UCAN
+  * Pros
+    * Build quality is good. Nice and narrow
+    * USB Type C connector
+    * Removable screw terminal connector.
+  * Cons
+    * I wish the Tx/Rx LED's were different color like green and blue on the original CANable.
+    * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness if you want to debug. 
+    * Need to solder at least 2 pin header for the boot pin.
+    * No case, but I already knew that prior to purchasing. 
+  * STM32F072CB - 128 Kbytes of Flash memory
+  * LED's
+    * TX (Red) = PA0
+    * RX (Red) = PA1
+  * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
+
+![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
+
+
+***
+
+### CANable V1 Pro Isolated
+  * Pros
+    * Build quality is good.
+    * Uses ADM3053 Isolation IC.
+    * Has push button for Boot pin. 
+    * USB Type C connector
+  * Cons
+    * LED's are different colors but not following CANable defaults. Green is uses as power indicator while red is used for CAN Rx. They should be swapped.
+  * STM32F072C8 - 64 Kbytes of Flash memory
+  * https://www.aliexpress.us/item/3256808639155688.html
+  * LED's
+    * TX (Red) = PA0
+    * RX (Blue) = PA1
+
+![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
+>Note: Doesn't come with the 4-pin header as seen in picture. I soldered some pins in for SWD debugging.
+
+***
+
 ### Innomaker USB2CAN-X2
 * Pros
     * Has 2 CAN channels with their own STM32F072C8
@@ -41,88 +102,6 @@ I've soldered a 4-pin right angle header on each of the daughter boards. Below i
 
 >Since this acts as 2 separate devices, you can use 2 instances of CAN-X to view each CAN node. I'm currently working on CAN-X to be able to view both devices in 1 instance of CAN-X, instead of 2 instances of CAN-X. 
 ***
-
-### FYSETC UCAN
-  * Pros
-    * Build quality is good. Nice and narrow
-    * USB Type C connector
-    * Removable screw terminal connector.
-  * Cons
-    * I wish the Tx/Rx LED's were different color like green and blue on the original CANable.
-    * I wish the SWD pins 3.3V, GND, SWCLK, SWDIO were grouped as 4 pin header. This requires a custom programming harness if you want to debug. 
-    * Need to solder at least 2 pin header for the boot pin.
-    * No case, but I already knew that prior to purchasing. 
-  * STM32F072CB - 128 Kbytes of Flash memory
-  * LED's
-    * TX (Red) = PA0
-    * RX (Red) = PA1
-  * Get [FYSETC UCAN](https://amzn.to/3HpTOA6) on Amazon. Currently $16.99
-
-![alt](https://m.media-amazon.com/images/I/61+qriSkn9L._AC_SX679_.jpg)
-
-***
-
-### Jhoinrch
-  * Pros
-    * Has nice PCB top and bottom covers sandwiching the main PCB board. 
-    * The Boot pin and 120 Ohm terminating resistor are selectable by switches.
-    * Company provided schematic upon request.
-  * Cons
-    * LED's are not using the default PA0/PA1 pins.
-    * I wish the LED's were different colors like the original CANable.
-    * Uses USB Type A connector. 
-    * The device no longer goes into boot mode so isn't recognized. However, it still can be programmed by SWD pins using ST-LinkV2. Will need to replace since it's from Amazon and under 30 days.
-  * STM32F072CB - 128 Kbytes of flash memory
-  * LED's
-    * Tx (Yellow) = PB0
-    * Rx (Yellow) = PB1
-  * Get [USB to CAN Bus Converter](https://amzn.to/45cS3PZ) on Amazon. Currently $18.99
-
-![alt](https://m.media-amazon.com/images/I/61HXb2xW04L._AC_SX679_.jpg)
-
-
-***
-
-### P_CAN 0.7e
-(The only distinguishable name on the PCB)
-  * Pros
-    * Build quality is good.
-    * Has spring type connector for CANH/CANL.
-    * 120 Ohm terminating resistor switch.
-    * USB Type C connector
-  * Cons
-    * No case
-    * Needs GND terminal in spring connector.
-  * STM32F072C8 - 64 Kbytes of Flash memory
-  * LED's
-    * TX (Green) = PA0
-    * RX (Blue) = PA1
-    * Uses inverse logic for LED control.
-  * Get it on [Amazon](https://amzn.to/4mWfjaP)
-![Image](https://m.media-amazon.com/images/I/61hjrz11lmL._AC_SL1500_.jpg)
-
-
-***
-
-### CANable V1 Pro Isolated
-  * Pros
-    * Build quality is good.
-    * Uses ADM3053 Isolation IC.
-    * Has push button for Boot pin. 
-    * USB Type C connector
-  * Cons
-    * LED's are different colors but not following CANable defaults. Green is uses as power indicator while red is used for CAN Rx. They should be swapped.
-  * STM32F072C8 - 64 Kbytes of Flash memory
-  * https://www.aliexpress.us/item/3256808639155688.html
-  * LED's
-    * TX (Red) = PA0
-    * RX (Blue) = PA1
-
-![alt](https://github.com/user-attachments/assets/f8872b67-39c0-4ea1-8e25-0339760766f3)
->Note: Doesn't come with the 4-pin header as seen in picture. I soldered some pins in for SWD debugging.
-
-***
-
  
 
 ### FW Validation
